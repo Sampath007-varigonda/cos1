@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GreenHaven — Products</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site">
+      <nav class="topbar">
+        <div class="brand">GreenHaven</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-count">0</span></a>
+        </div>
+      </nav>
+
+      <main class="content container">
+        <h1>Houseplants</h1>
+
+        <section class="categories">
+          <div class="category" data-category="Low Light">
+            <h2>Low Light</h2>
+            <div id="cat-low-light" class="product-grid"></div>
+          </div>
+
+          <div class="category" data-category="Air Purifying">
+            <h2>Air Purifying</h2>
+            <div id="cat-air" class="product-grid"></div>
+          </div>
+
+          <div class="category" data-category="Succulents">
+            <h2>Succulents</h2>
+            <div id="cat-succulents" class="product-grid"></div>
+          </div>
+        </section>
+      </main>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>GreenHaven — Cart</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site">
+      <nav class="topbar">
+        <div class="brand">GreenHaven</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Shop</a>
+          <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-count">0</span></a>
+        </div>
+      </nav>
+
+      <main class="content container">
+        <h1>Your Cart</h1>
+        <div id="cart-items"></div>
+
+        <div class="cart-summary">
+          <p>Total items: <span id="total-items">0</span></p>
+          <p>Total cost: $<span id="total-cost">0.00</span></p>
+          <div class="cart-actions">
+            <button id="checkout" class="btn">Checkout</button>
+            <a href="products.html" class="btn">Continue Shopping</a>
+          </div>
+        </div>
+      </main>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
